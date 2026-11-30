@@ -25,6 +25,15 @@
 
     <!-- A RecyclerView with some commonly used attributes -->
 
+    <ProgressBar
+        android:id="@+id/loader"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtInventario"
+        android:indeterminate="true"
+        android:visibility="gone" />
+
     <android.support.v4.widget.SwipeRefreshLayout
         xmlns:android="http://schemas.android.com/apk/res/android"
         android:id="@+id/my_swipe_refresh"
@@ -51,5 +60,8 @@
         android:layout_marginRight="12dp"
         android:elevation="2dp"
         android:src="@android:drawable/ic_menu_add" />
+
+
+
 
 </RelativeLayout>

@@ -1,5 +1,6 @@
 package dsa.upc.edu.listapp;
 
+import android.content.Intent;
 import android.support.v7.app.AppCompatActivity;
 import android.os.Bundle;
 import android.view.View;
@@ -28,6 +29,8 @@ RegisterActivity extends AppCompatActivity {
         button.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
+
+                startActivity(new Intent(RegisterActivity.this, MainActivity.class));
 
                 EditText nif = (EditText) findViewById(R.id.nif);
                 EditText name = (EditText) findViewById(R.id.name);

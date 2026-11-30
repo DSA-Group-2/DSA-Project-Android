@@ -14,11 +14,15 @@ import java.util.List;
 import java.util.HashMap;
 
 
+
 import dsa.upc.edu.listapp.github.*;
 
 import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
+
+import android.view.View;
+import android.widget.ProgressBar;
 
 // Based on http://www.vogella.com/tutorials/AndroidRecyclerView/article.html
 //      and https://zeroturnaround.com/rebellabs/getting-started-with-retrofit-2/
@@ -36,8 +40,11 @@ public class MainActivity extends AppCompatActivity {
     private MyAdapter adapter;
     private RecyclerView.LayoutManager layoutManager;
     private SwipeRefreshLayout swipeRefreshLayout;
+    private ProgressBar loader;
 
     private final String TAG = MainActivity.class.getSimpleName();
+
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -50,6 +57,7 @@ public class MainActivity extends AppCompatActivity {
         //guarda usuario y monedas en una variable
         TextView txtUsuario = (TextView) findViewById(R.id.txtUsuario);
         TextView txtMonedas = (TextView) findViewById(R.id.txtMonedas);
+        loader = (ProgressBar) findViewById(R.id.loader);
 
         txtUsuario.setText("Usuario: " + nombreUsuario);
         txtMonedas.setText("Monedas: " + monedas);
@@ -103,12 +111,14 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void doApiCall(final SwipeRefreshLayout mySwipeRefreshLayout) {
+        loader.setVisibility(View.VISIBLE);           // show bar (waiting starts)
         ProductApi gitHubService = API.getGithub();
         Call<List<Product>> call = gitHubService.products();
 
         call.enqueue(new Callback<List<Product>>() {
             @Override
             public void onResponse(Call<List<Product>> call, Response<List<Product>> response) {
+                loader.setVisibility(View.GONE);
                 // set the results to the adapter
                 adapter.setData(response.body());
                 if (response.body() != null) {
@@ -122,6 +132,7 @@ public class MainActivity extends AppCompatActivity {
             }
             @Override
             public void onFailure(Call<List<Product>> call, Throwable t) {
+                loader.setVisibility(View.GONE);
                 if(mySwipeRefreshLayout!=null) mySwipeRefreshLayout.setRefreshing(false);
 
                 String msg = "Error in retrofit: "+t.toString();
