@@ -25,6 +25,8 @@ RegisterActivity extends AppCompatActivity {
         setContentView(R.layout.activity_register);
 
         Button button = (Button) findViewById(R.id.loginButton);
+        Button btnVolver = findViewById(R.id.btnVolver);
+        btnVolver.setOnClickListener(v -> finish());
 
         button.setOnClickListener(new View.OnClickListener() {
             @Override

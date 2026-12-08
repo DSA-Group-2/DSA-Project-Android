@@ -47,7 +47,7 @@ LoginActivity extends AppCompatActivity {
                 if (name.getText().toString().isEmpty() ||
                         password.getText().toString().isEmpty()) {
 
-                    textView.setText("Fill in all fields");
+                    textView.setText("Rellena todos los campos");
                     return;
                 }
 
@@ -61,12 +61,12 @@ LoginActivity extends AppCompatActivity {
                     public void onResponse(Call<HashMap<String, String>> call, Response<HashMap<String, String>> response){
                         if (response.code() == 200 && response.body() != null) {
 
-                            textView.setText("Correct login");
+                            textView.setText("Login correcto");
 
                             String nif = response.body().get("nif");
                             String nombre = response.body().get("name");
 
-                            Intent intent = new Intent(LoginActivity.this, MainActivity.class);
+                            Intent intent = new Intent(LoginActivity.this, MenuActivity.class);
 
                             intent.putExtra("usuario", nombre);
                             intent.putExtra("nif", nif);
@@ -74,7 +74,7 @@ LoginActivity extends AppCompatActivity {
                             startActivity(intent);
                         }
                         else if (response.code() == 401) {
-                            textView.setText("Incorrect username or password");
+                            textView.setText("Usuario o contraseña incorrectos");
                         }
                         else {
                             textView.setText("Error" + response.code());
@@ -83,7 +83,7 @@ LoginActivity extends AppCompatActivity {
 
                     @Override
                     public void onFailure(Call<HashMap<String, String>> call, Throwable t) {
-                        textView.setText("Something went wrong: " + t.getMessage());
+                        textView.setText("Algo ha ido mal: " + t.getMessage());
                     }
                 });
             }

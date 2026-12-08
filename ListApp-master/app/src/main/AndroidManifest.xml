@@ -21,6 +21,11 @@
             -->
         </activity>
         <activity android:name=".RegisterActivity" android:exported="true"/>
+        <activity android:name=".MenuActivity" android:exported="true" />
+        <activity android:name=".InventarioActivity" android:exported="true" />
+        <activity android:name=".PerfilActivity" android:exported="true"/>
+        <activity android:name=".RankingActivity" android:exported="true" />
+        <activity android:name=".AjustesActivity" android:exported="true" />
         <activity android:name=".LoginActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

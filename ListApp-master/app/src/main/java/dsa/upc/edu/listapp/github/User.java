@@ -23,5 +23,6 @@ public class User {
     }
 
     public double getDinero() {return dinero;}
+    public String getName() {return name; }
     public HashMap<String, Integer> getInventario() {return inventario;}
 }
