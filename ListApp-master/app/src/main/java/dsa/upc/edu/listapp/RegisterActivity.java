@@ -9,6 +9,7 @@ import android.widget.EditText;
 import android.widget.TextView;
 
 import dsa.upc.edu.listapp.github.API;
+import dsa.upc.edu.listapp.github.SessionManager;
 import dsa.upc.edu.listapp.github.User;
 import dsa.upc.edu.listapp.github.UserApi;
 
@@ -31,57 +32,34 @@ RegisterActivity extends AppCompatActivity {
         button.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-
-                startActivity(new Intent(RegisterActivity.this, MainActivity.class));
-
-                EditText nif = (EditText) findViewById(R.id.nif);
-                EditText name = (EditText) findViewById(R.id.name);
-                EditText surname = (EditText) findViewById(R.id.surname);
-                EditText mail = (EditText) findViewById(R.id.mail);
-                EditText password = (EditText) findViewById(R.id.password);
-
+                String username = ((EditText) findViewById(R.id.username)).getText().toString().trim();
+                String email = ((EditText) findViewById(R.id.mail)).getText().toString().trim();
+                String password = ((EditText) findViewById(R.id.password)).getText().toString();
                 final TextView textView = (TextView) findViewById(R.id.registerResult);
 
-                if (nif.getText().toString().isEmpty() ||
-                        name.getText().toString().isEmpty() ||
-                        surname.getText().toString().isEmpty() ||
-                        mail.getText().toString().isEmpty() ||
-                        password.getText().toString().isEmpty()) {
-
-                    textView.setText("Fill in all fields");
+                if (username.isEmpty() || email.isEmpty() || password.isEmpty()) {
+                    textView.setText("Rellena todos los campos");
                     return;
                 }
-
-                User user = new User(
-                        nif.getText().toString(),
-                        name.getText().toString(),
-                        surname.getText().toString(),
-                        mail.getText().toString(),
-                        password.getText().toString(),
-                        0
-                );
-
-                UserApi userService = API.getUserApi();
-                Call<Void> call = userService.register(user);
-
+                User user = new User(username, email, password);
+                Call<Void> call = API.getUserApi().register(user);
                 call.enqueue(new Callback<Void>() {
                     @Override
                     public void onResponse(Call<Void> call, Response<Void> response) {
-
                         if (response.code() == 201) {
-                            textView.setText("User registered");
-                        }
-                        else if (response.code() == 409) {
-                            textView.setText("User already exists");
-                        }
-                        else {
-                            textView.setText("Registration error");
+                            new SessionManager(RegisterActivity.this).guardar(username);
+                            Intent intent = new Intent(RegisterActivity.this, MenuActivity.class);
+                            intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+                            startActivity(intent);
+                        } else if (response.code() == 409) {
+                            textView.setText("El usuario ya existe");
+                        } else {
+                            textView.setText("Error en el registro");
                         }
                     }
-
                     @Override
                     public void onFailure(Call<Void> call, Throwable t) {
-                        textView.setText("Something went wrong: " + t.getMessage());
+                        textView.setText("Algo ha ido mal: " + t.getMessage());
                     }
                 });
             }

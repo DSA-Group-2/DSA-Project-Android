@@ -49,7 +49,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="NOMBRE"
+                android:text="USUARIO"
                 android:textColor="#A0B4A0"
                 android:textSize="13sp" />
 
@@ -61,22 +61,6 @@
                 android:textColor="#FFFFFF"
                 android:textSize="20sp"
                 android:textStyle="bold"
-                android:layout_marginBottom="25dp" />
-
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="NIF"
-                android:textColor="#A0B4A0"
-                android:textSize="13sp" />
-
-            <TextView
-                android:id="@+id/txtNif"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:text="Cargando..."
-                android:textColor="#FFFFFF"
-                android:textSize="18sp"
                 android:layout_marginBottom="25dp" />
 
             <TextView

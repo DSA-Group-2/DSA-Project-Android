@@ -6,6 +6,8 @@ import android.support.v7.app.AppCompatActivity;
 import android.widget.Button;
 import android.widget.Toast;
 
+import dsa.upc.edu.listapp.github.SessionManager;
+
 public class MenuActivity extends AppCompatActivity {
 
     String usuario;
@@ -16,8 +18,8 @@ public class MenuActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_menu);
 
-        usuario = getIntent().getStringExtra("usuario");
-        nif = getIntent().getStringExtra("nif");
+        usuario = new SessionManager(this).getUsername();
+        nif = usuario;
 
         Button btnJugar = findViewById(R.id.btnJugar);
         Button btnTienda = findViewById(R.id.btnTienda);

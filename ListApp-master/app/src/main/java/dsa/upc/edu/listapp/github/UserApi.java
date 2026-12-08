@@ -17,7 +17,7 @@ public interface UserApi {
     @POST("user/order")
     Call<Order> comprar(@Body Order pedido);
 
-    @GET("user/{nif}")
-    Call<User> getUser(@Path("nif") String nif);
+    @GET("user/{username}")
+    Call<User> getUser(@Path("username") String username);
 
 }

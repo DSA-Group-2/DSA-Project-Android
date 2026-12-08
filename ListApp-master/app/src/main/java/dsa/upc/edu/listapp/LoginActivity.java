@@ -10,6 +10,7 @@ import android.content.Intent;
 
 import dsa.upc.edu.listapp.github.API;
 import dsa.upc.edu.listapp.github.Credentials;
+import dsa.upc.edu.listapp.github.SessionManager;
 import dsa.upc.edu.listapp.github.UserApi;
 
 import retrofit2.Call;
@@ -23,6 +24,12 @@ LoginActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        SessionManager session = new SessionManager(this);
+        if (session.getUsername() != null) {
+            startActivity(new Intent(LoginActivity.this, MenuActivity.class));
+            finish();
+            return;
+        }
         setContentView(R.layout.activity_login);
 
         Button button = (Button) findViewById(R.id.loginButton);
@@ -61,17 +68,14 @@ LoginActivity extends AppCompatActivity {
                     public void onResponse(Call<HashMap<String, String>> call, Response<HashMap<String, String>> response){
                         if (response.code() == 200 && response.body() != null) {
 
-                            textView.setText("Login correcto");
-
-                            String nif = response.body().get("nif");
-                            String nombre = response.body().get("name");
-
-                            Intent intent = new Intent(LoginActivity.this, MenuActivity.class);
-
-                            intent.putExtra("usuario", nombre);
-                            intent.putExtra("nif", nif);
-
-                            startActivity(intent);
+                            String username = response.body().get("username");
+                            if (username == null) {
+                                textView.setText("Respuesta sin username");
+                                return;
+                            }
+                            session.guardar(username);
+                            startActivity(new Intent(LoginActivity.this, MenuActivity.class));
+                            finish();
                         }
                         else if (response.code() == 401) {
                             textView.setText("Usuario o contraseña incorrectos");

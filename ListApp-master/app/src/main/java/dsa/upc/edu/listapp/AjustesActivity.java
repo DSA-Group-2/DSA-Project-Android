@@ -6,6 +6,8 @@ import android.os.Bundle;
 import android.support.v7.app.AppCompatActivity;
 import android.widget.Button;
 
+import dsa.upc.edu.listapp.github.SessionManager;
+
 public class AjustesActivity extends AppCompatActivity {
 
     @Override
@@ -19,6 +21,7 @@ public class AjustesActivity extends AppCompatActivity {
         btnVolver.setOnClickListener(v -> finish());
 
         btnLogout.setOnClickListener(v -> {
+            new SessionManager(this).cerrar();
 
             Intent intent = new Intent(
                     AjustesActivity.this,

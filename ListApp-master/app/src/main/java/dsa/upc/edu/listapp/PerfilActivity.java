@@ -15,9 +15,7 @@ import retrofit2.Response;
 public class PerfilActivity extends AppCompatActivity {
 
     String nif;
-
     TextView txtNombre;
-    TextView txtNif;
     TextView txtMonedas;
 
     @Override
@@ -28,7 +26,6 @@ public class PerfilActivity extends AppCompatActivity {
         nif = getIntent().getStringExtra("nif");
 
         txtNombre = findViewById(R.id.txtNombre);
-        txtNif = findViewById(R.id.txtNif);
         txtMonedas = findViewById(R.id.txtMonedas);
 
         Button btnVolver = findViewById(R.id.btnVolver);
@@ -48,8 +45,7 @@ public class PerfilActivity extends AppCompatActivity {
 
                     User user = response.body();
 
-                    txtNombre.setText(user.getName());
-                    txtNif.setText(nif);
+                    txtNombre.setText(user.getUsername()); // antes getName()
                     txtMonedas.setText(user.getDinero() + " monedas");
 
                 } else {
