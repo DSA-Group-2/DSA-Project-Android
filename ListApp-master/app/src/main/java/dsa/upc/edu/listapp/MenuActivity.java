@@ -1,5 +1,7 @@
 package dsa.upc.edu.listapp;
 
+import android.content.ActivityNotFoundException;
+import android.content.ComponentName;
 import android.content.Intent;
 import android.os.Bundle;
 import android.support.v7.app.AppCompatActivity;
@@ -12,6 +14,8 @@ public class MenuActivity extends AppCompatActivity {
 
     String usuario;
     String nif;
+
+    private static final int REQUEST_CODE_JUEGO = 1;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -28,9 +32,29 @@ public class MenuActivity extends AppCompatActivity {
         Button btnRanking = findViewById(R.id.btnRanking);
         Button btnAjustes = findViewById(R.id.btnAjustes);
 
-        btnJugar.setOnClickListener(v ->
-                Toast.makeText(this, "Próximamente: Unity", Toast.LENGTH_SHORT).show()
-        );
+        btnJugar.setOnClickListener(v -> {
+            Intent intent = new Intent();
+            intent.setComponent(new ComponentName("dsa.app3","com.company.product.OverrideExample"));
+            intent.putExtra("nif", nif);
+            intent.putExtra("usuario", usuario);
+
+
+            try
+            {
+                startActivityForResult(intent, REQUEST_CODE_JUEGO);
+            }
+
+
+            catch (ActivityNotFoundException e)
+
+
+            {
+                Toast.makeText(this, "El juego no está instalado", Toast.LENGTH_SHORT).show();
+            }
+
+
+        });
+
 
         btnTienda.setOnClickListener(v -> {
             Intent intent = new Intent(MenuActivity.this, MainActivity.class);
