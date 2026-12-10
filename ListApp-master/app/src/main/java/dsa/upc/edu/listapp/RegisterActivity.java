@@ -41,6 +41,13 @@ RegisterActivity extends AppCompatActivity {
                     textView.setText("Rellena todos los campos");
                     return;
                 }
+
+                if (!email.contains("@") || !email.contains(".")) {
+                    textView.setText("El correo electrónico no es válido");
+                    return;
+                }
+
+
                 User user = new User(username, email, password);
                 Call<Void> call = API.getUserApi().register(user);
                 call.enqueue(new Callback<Void>() {

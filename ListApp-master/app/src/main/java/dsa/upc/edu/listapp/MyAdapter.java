@@ -98,8 +98,33 @@ public class MyAdapter extends RecyclerView.Adapter<MyAdapter.ViewHolder> {
             }
         });
 
+
+
+        String url = c.image_url;
+        if (url != null && !url.trim().isEmpty())
+        {
+            url = url.trim();
+
+            if (!url.startsWith("http://") && !url.startsWith("https://")) {
+                if (url.startsWith("/"))
+                {
+                    url = url.substring(1);
+                }
+
+                url = "https://dsa2.upc.edu/" + url;
+            }
+        }
+
+        else
+        {
+            url = null;
+        }
+
+
         GlideApp.with(holder.icon.getContext())
-                .load(c.image_url)
+                .load(url)
+                //.placeholder(R.drawable.portadajuego)
+                .placeholder(android.R.drawable.ic_popup_sync)
                 .into(holder.icon);
     }
 
