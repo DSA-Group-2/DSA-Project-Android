@@ -3,6 +3,7 @@ package dsa.upc.edu.listapp;
 import android.content.Intent;
 import android.support.v7.app.AppCompatActivity;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
@@ -53,6 +54,7 @@ RegisterActivity extends AppCompatActivity {
                 call.enqueue(new Callback<Void>() {
                     @Override
                     public void onResponse(Call<Void> call, Response<Void> response) {
+                        Log.d("REGISTER", "Código HTTP: " + response.code());
                         if (response.code() == 201) {
                             new SessionManager(RegisterActivity.this).guardar(username);
                             Intent intent = new Intent(RegisterActivity.this, MenuActivity.class);
@@ -67,6 +69,7 @@ RegisterActivity extends AppCompatActivity {
                     @Override
                     public void onFailure(Call<Void> call, Throwable t) {
                         textView.setText("Algo ha ido mal: " + t.getMessage());
+                        Log.e("REGISTER", "Error de conexión", t);
                     }
                 });
             }
