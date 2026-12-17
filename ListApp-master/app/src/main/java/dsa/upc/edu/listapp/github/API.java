@@ -8,12 +8,12 @@ import retrofit2.converter.gson.GsonConverterFactory;
 public class API {
 
     //Máquina OpenStack
-    public static String URL = "https://dsa2.upc.edu/dsaApp/";
+    //public static String URL = "https://dsa2.upc.edu/dsaApp/";
 
     //final static String URL = "http://10.4.120.111:8080/dsaApp/";
 
 
-    //final static String URL = "http://10.0.2.2:8080/dsaApp/";
+    final static String URL = "http://10.0.2.2:8080/dsaApp/";
     //PARA PRUEBA EN LOCAL: final static String URL = "http://10.0.2.2:8080/dsaApp/";
     private static Retrofit retrofit;
     private static ProductApi github;
@@ -47,5 +47,24 @@ public class API {
         }
         return userApi;
     }
+
+    private static InsigniaApi insigniaApi;
+
+    public static InsigniaApi getInsigniaApi() {
+        if (insigniaApi == null)
+        {
+            insigniaApi = getRetrofit().create(InsigniaApi.class);
+        }
+        return insigniaApi;
+    }
+
+
+
+
+
+
+
+
+
 
 }

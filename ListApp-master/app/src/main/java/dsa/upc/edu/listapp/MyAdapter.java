@@ -111,7 +111,8 @@ public class MyAdapter extends RecyclerView.Adapter<MyAdapter.ViewHolder> {
                     url = url.substring(1);
                 }
 
-                url = "https://dsa2.upc.edu/" + url;
+                //url = "https://dsa2.upc.edu/" + url;
+                url = "http://10.0.2.2:8080/" + url;
             }
         }
 

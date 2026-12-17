@@ -32,6 +32,7 @@ public class MenuActivity extends AppCompatActivity {
         Button btnRanking = findViewById(R.id.btnRanking);
         Button btnAjustes = findViewById(R.id.btnAjustes);
 
+
         btnJugar.setOnClickListener(v -> {
             Intent intent = new Intent();
             intent.setComponent(new ComponentName("dsa.app3","com.company.product.OverrideExample"));
