@@ -84,6 +84,15 @@
             android:layout_height="55dp"
             android:text="AJUSTES"
             android:textColor="#FFFFFF"
+            android:background="@drawable/boton_menu"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnPreguntas"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="CONSULTAS / PREGUNTAS"
+            android:textColor="#FFFFFF"
             android:background="@drawable/boton_menu" />
 
     </LinearLayout>

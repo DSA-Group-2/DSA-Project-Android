@@ -31,6 +31,7 @@ public class MenuActivity extends AppCompatActivity {
         Button btnPerfil = findViewById(R.id.btnPerfil);
         Button btnRanking = findViewById(R.id.btnRanking);
         Button btnAjustes = findViewById(R.id.btnAjustes);
+        Button btnPreguntas = findViewById(R.id.btnPreguntas);
 
         btnJugar.setOnClickListener(v -> {
             Intent intent = new Intent();
@@ -88,6 +89,12 @@ public class MenuActivity extends AppCompatActivity {
                     AjustesActivity.class
             );
 
+            startActivity(intent);
+        });
+
+        btnPreguntas.setOnClickListener(v -> {
+            Intent intent = new Intent(MenuActivity.this, QuestionActivity.class);
+            intent.putExtra("user", usuario);
             startActivity(intent);
         });
     }
