@@ -9,5 +9,4 @@ public interface ProductApi {
     @GET("product")
     Call<List<Product>> products(
          );
-
 }
