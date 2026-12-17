@@ -86,6 +86,16 @@
             android:textColor="#FFFFFF"
             android:background="@drawable/boton_menu" />
 
+        <Button
+            android:id="@+id/btnForo"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="FORO"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/boton_menu"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="14dp" />
+
     </LinearLayout>
 </ScrollView>
 
