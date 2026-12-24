@@ -63,4 +63,23 @@ public class API {
         return faqApi;
     }
 
+    private static InsigniaApi insigniaApi;
+
+    public static InsigniaApi getInsigniaApi() {
+        if (insigniaApi == null)
+        {
+            insigniaApi = getRetrofit().create(InsigniaApi.class);
+        }
+        return insigniaApi;
+    }
+
+
+
+
+
+
+
+
+
+
 }

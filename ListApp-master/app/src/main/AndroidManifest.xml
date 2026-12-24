@@ -29,7 +29,10 @@
         <activity android:name=".ForoActivity" android:exported="false" />
         <activity android:name=".DenunciaActivity" android:exported="false" />
         <activity android:name=".DenunciasActivity" android:exported="false" />
+        <activity android:name=".InsigniasActivity" android:exported="false" />
         <activity android:name=".LoginActivity" android:exported="true">
+
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
