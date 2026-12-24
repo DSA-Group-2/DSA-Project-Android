@@ -79,6 +79,15 @@
             android:layout_marginBottom="14dp" />
 
         <Button
+            android:id="@+id/btnFaq"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="FAQs"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/boton_menu"
+            android:layout_marginBottom="14dp" />
+
+        <Button
             android:id="@+id/btnAjustes"
             android:layout_width="match_parent"
             android:layout_height="55dp"
