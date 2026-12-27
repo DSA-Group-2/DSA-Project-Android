@@ -12,16 +12,22 @@ public class API {
 
     //final static String URL = "http://10.4.120.111:8080/dsaApp/";
 
+
     final static String URL = "http://10.0.2.2:8080/dsaApp/";
     //PARA PRUEBA EN LOCAL: final static String URL = "http://10.0.2.2:8080/dsaApp/";
     private static Retrofit retrofit;
     private static ProductApi github;
     private static UserApi userApi;
+<<<<<<< HEAD
     private static FaqApi faqApi;
 
     private static ForoApi foroApi;
 
     private static MediaApi mediaApi;
+    private static FaqApi faqApi;
+    private static ForoApi foroApi;
+    private static MediaApi mediaApi;
+    private static QuestionApi questionApi;
 
     public static Retrofit getRetrofit() {
         if(retrofit==null) {
@@ -74,21 +80,18 @@ public class API {
         }
         return insigniaApi;
     }
-
-
-
-
-
-
-
-
-
-
     public static MediaApi getMediaApi() {
         if (mediaApi == null) {
             mediaApi = getRetrofit().create(MediaApi.class);
         }
         return mediaApi;
+    }
+
+    public static QuestionApi getQuestionApi() {
+        if(questionApi==null) {
+            questionApi = getRetrofit().create(QuestionApi.class);
+        }
+        return questionApi;
     }
 
 }

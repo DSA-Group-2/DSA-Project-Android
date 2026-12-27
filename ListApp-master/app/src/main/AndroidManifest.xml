@@ -26,11 +26,12 @@
         <activity android:name=".PerfilActivity" android:exported="true"/>
         <activity android:name=".RankingActivity" android:exported="true" />
         <activity android:name=".AjustesActivity" android:exported="true" />
-        <activity android:name=".ForoActivity" android:exported="false" />
+<<<        <activity android:name=".ForoActivity" android:exported="false" />
         <activity android:name=".DenunciaActivity" android:exported="false" />
         <activity android:name=".DenunciasActivity" android:exported="false" />
         <activity android:name=".InsigniasActivity" android:exported="false" />
         <activity android:name=".MediaActivity" android:exported="false" />
+        <activity android:name=".QuestionActivity" android:exported="false" />
         <activity android:name=".LoginActivity" android:exported="true">
 
 

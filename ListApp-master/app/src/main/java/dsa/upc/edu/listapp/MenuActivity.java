@@ -34,11 +34,9 @@ public class MenuActivity extends AppCompatActivity {
         Button btnDenuncias = findViewById(R.id.btnDenuncias);
         Button btnAjustes = findViewById(R.id.btnAjustes);
         Button btnVideos = findViewById(R.id.btnVideos);
-
         Button btnForo = findViewById(R.id.btnForo);
         Button btnFaq = findViewById(R.id.btnFaq);
-
-
+        Button btnPreguntas = findViewById(R.id.btnPreguntas);
         btnJugar.setOnClickListener(v -> {
             Intent intent = new Intent();
             intent.setComponent(new ComponentName("dsa.app3","com.company.product.OverrideExample"));
@@ -119,10 +117,14 @@ public class MenuActivity extends AppCompatActivity {
         });
 
         btnVideos.setOnClickListener(v -> {
-
             Intent intent = new Intent(MenuActivity.this, MediaActivity.class);
             startActivity(intent);
+        });
 
+        btnPreguntas.setOnClickListener(v -> {
+            Intent intent = new Intent(MenuActivity.this, QuestionActivity.class);
+            intent.putExtra("user", usuario);
+            startActivity(intent);
         });
     }
 }
