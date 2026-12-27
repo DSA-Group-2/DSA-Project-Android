@@ -21,6 +21,8 @@ public class API {
 
     private static ForoApi foroApi;
 
+    private static MediaApi mediaApi;
+
     public static Retrofit getRetrofit() {
         if(retrofit==null) {
             HttpLoggingInterceptor interceptor = new HttpLoggingInterceptor();
@@ -81,5 +83,12 @@ public class API {
 
 
 
+
+    public static MediaApi getMediaApi() {
+        if (mediaApi == null) {
+            mediaApi = getRetrofit().create(MediaApi.class);
+        }
+        return mediaApi;
+    }
 
 }

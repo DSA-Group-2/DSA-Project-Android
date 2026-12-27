@@ -33,6 +33,7 @@ public class MenuActivity extends AppCompatActivity {
         Button btnDenunciar = findViewById(R.id.btnDenunciar);
         Button btnDenuncias = findViewById(R.id.btnDenuncias);
         Button btnAjustes = findViewById(R.id.btnAjustes);
+        Button btnVideos = findViewById(R.id.btnVideos);
 
         Button btnForo = findViewById(R.id.btnForo);
         Button btnFaq = findViewById(R.id.btnFaq);
@@ -60,7 +61,6 @@ public class MenuActivity extends AppCompatActivity {
 
 
         });
-
 
         btnTienda.setOnClickListener(v -> {
             Intent intent = new Intent(MenuActivity.this, MainActivity.class);
@@ -116,6 +116,13 @@ public class MenuActivity extends AppCompatActivity {
                     ForoActivity.class);
 
             startActivity(intent);
+        });
+
+        btnVideos.setOnClickListener(v -> {
+
+            Intent intent = new Intent(MenuActivity.this, MediaActivity.class);
+            startActivity(intent);
+
         });
     }
 }

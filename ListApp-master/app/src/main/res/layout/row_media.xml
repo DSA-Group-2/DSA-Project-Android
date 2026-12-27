@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:padding="15dp"
+    android:orientation="vertical"
+    android:background="@drawable/tarjeta_producto">
+
+    <TextView
+        android:id="@+id/txtDescripcion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Descripción del vídeo"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/txtEnlace"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="https://youtu.be/..."
+        android:textColor="#A0B4A0"
+        android:textSize="13sp" />
+
+</LinearLayout>
