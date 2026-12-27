@@ -12,20 +12,15 @@ public class API {
 
     //final static String URL = "http://10.4.120.111:8080/dsaApp/";
 
+    //Para pruebas en localhost
+    public static final String URL = "http://10.0.2.2:8080/dsaApp/";
 
-    final static String URL = "http://10.0.2.2:8080/dsaApp/";
-    //PARA PRUEBA EN LOCAL: final static String URL = "http://10.0.2.2:8080/dsaApp/";
     private static Retrofit retrofit;
     private static ProductApi github;
     private static UserApi userApi;
-<<<<<<< HEAD
-    private static FaqApi faqApi;
-
-    private static ForoApi foroApi;
-
-    private static MediaApi mediaApi;
     private static FaqApi faqApi;
     private static ForoApi foroApi;
+    private static InsigniaApi insigniaApi;
     private static MediaApi mediaApi;
     private static QuestionApi questionApi;
 
@@ -33,9 +28,10 @@ public class API {
         if(retrofit==null) {
             HttpLoggingInterceptor interceptor = new HttpLoggingInterceptor();
             interceptor.setLevel(HttpLoggingInterceptor.Level.BASIC);
-            OkHttpClient client = new OkHttpClient.Builder().addInterceptor(interceptor).build();
+            OkHttpClient client = new OkHttpClient.Builder()
+                    .addInterceptor(interceptor).build();
 
-            retrofit = new retrofit2.Retrofit.Builder()
+            retrofit = new Retrofit.Builder()
                     .baseUrl(URL)
                     .addConverterFactory(GsonConverterFactory.create())
                     .client(client)
@@ -57,6 +53,7 @@ public class API {
         }
         return userApi;
     }
+
     public static ForoApi getForoApi() {
         if(foroApi==null) {
             foroApi = getRetrofit().create(ForoApi.class);
@@ -71,17 +68,15 @@ public class API {
         return faqApi;
     }
 
-    private static InsigniaApi insigniaApi;
-
     public static InsigniaApi getInsigniaApi() {
-        if (insigniaApi == null)
-        {
+        if(insigniaApi==null) {
             insigniaApi = getRetrofit().create(InsigniaApi.class);
         }
         return insigniaApi;
     }
+
     public static MediaApi getMediaApi() {
-        if (mediaApi == null) {
+        if(mediaApi==null) {
             mediaApi = getRetrofit().create(MediaApi.class);
         }
         return mediaApi;
@@ -93,5 +88,4 @@ public class API {
         }
         return questionApi;
     }
-
 }
