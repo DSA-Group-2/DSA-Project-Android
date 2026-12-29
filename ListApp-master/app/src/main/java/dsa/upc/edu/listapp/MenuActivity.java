@@ -30,8 +30,13 @@ public class MenuActivity extends AppCompatActivity {
         Button btnInventario = findViewById(R.id.btnInventario);
         Button btnPerfil = findViewById(R.id.btnPerfil);
         Button btnRanking = findViewById(R.id.btnRanking);
+        Button btnDenunciar = findViewById(R.id.btnDenunciar);
+        Button btnDenuncias = findViewById(R.id.btnDenuncias);
         Button btnAjustes = findViewById(R.id.btnAjustes);
-
+        Button btnVideos = findViewById(R.id.btnVideos);
+        Button btnForo = findViewById(R.id.btnForo);
+        Button btnFaq = findViewById(R.id.btnFaq);
+        Button btnPreguntas = findViewById(R.id.btnPreguntas);
         btnJugar.setOnClickListener(v -> {
             Intent intent = new Intent();
             intent.setComponent(new ComponentName("dsa.app3","com.company.product.OverrideExample"));
@@ -54,7 +59,6 @@ public class MenuActivity extends AppCompatActivity {
 
 
         });
-
 
         btnTienda.setOnClickListener(v -> {
             Intent intent = new Intent(MenuActivity.this, MainActivity.class);
@@ -82,12 +86,44 @@ public class MenuActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+        btnFaq.setOnClickListener(v -> {
+            Intent intent = new Intent(MenuActivity.this, FaqActivity.class);
+            startActivity(intent);
+        });
+
+        btnDenunciar.setOnClickListener(v -> {
+            Intent intent = new Intent(MenuActivity.this, DenunciaActivity.class);
+            startActivity(intent);
+        });
+
+        btnDenuncias.setOnClickListener(v -> {
+            Intent intent = new Intent(MenuActivity.this, DenunciasActivity.class);
+            startActivity(intent);
+        });
+
         btnAjustes.setOnClickListener(v -> {
 
             Intent intent = new Intent(MenuActivity.this,
                     AjustesActivity.class
             );
+            startActivity(intent);
+        });
+        btnForo.setOnClickListener(v -> {
 
+            Intent intent = new Intent(MenuActivity.this,
+                    ForoActivity.class);
+
+            startActivity(intent);
+        });
+
+        btnVideos.setOnClickListener(v -> {
+            Intent intent = new Intent(MenuActivity.this, MediaActivity.class);
+            startActivity(intent);
+        });
+
+        btnPreguntas.setOnClickListener(v -> {
+            Intent intent = new Intent(MenuActivity.this, QuestionActivity.class);
+            intent.putExtra("user", usuario);
             startActivity(intent);
         });
     }

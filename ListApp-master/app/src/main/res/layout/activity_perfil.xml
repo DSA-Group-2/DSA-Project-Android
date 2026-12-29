@@ -79,6 +79,16 @@
                 android:textSize="20sp"
                 android:textStyle="bold" />
 
+
+            <Button
+                android:id="@+id/btnInsignias"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="VER INSIGNIAS"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/boton_menu"
+                android:layout_marginTop="25dp" />
+
         </LinearLayout>
 
     </LinearLayout>

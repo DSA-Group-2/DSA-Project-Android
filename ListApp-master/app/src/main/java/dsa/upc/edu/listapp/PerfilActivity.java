@@ -11,6 +11,7 @@ import dsa.upc.edu.listapp.github.User;
 import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
+import android.content.Intent;
 
 public class PerfilActivity extends AppCompatActivity {
 
@@ -30,6 +31,15 @@ public class PerfilActivity extends AppCompatActivity {
 
         Button btnVolver = findViewById(R.id.btnVolver);
         btnVolver.setOnClickListener(v -> finish());
+
+
+        Button btnInsignias = findViewById(R.id.btnInsignias);
+
+        btnInsignias.setOnClickListener(v -> {
+            Intent intent = new Intent(PerfilActivity.this, InsigniasActivity.class);
+            intent.putExtra("nif", nif);
+            startActivity(intent);
+        });
 
         cargarPerfil();
     }

@@ -10,28 +10,44 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/AppTheme">
-        <activity android:name=".MainActivity">
-        </activity>
-        <activity android:name=".RetrofitActivity">
-            <!--
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-            -->
-        </activity>
-        <activity android:name=".RegisterActivity" android:exported="true"/>
+
+        <activity android:name=".MainActivity" />
+
+        <activity android:name=".RetrofitActivity" />
+
+        <activity android:name=".RegisterActivity" android:exported="true" />
+
         <activity android:name=".MenuActivity" android:exported="true" />
+
         <activity android:name=".InventarioActivity" android:exported="true" />
-        <activity android:name=".PerfilActivity" android:exported="true"/>
+
+        <activity android:name=".PerfilActivity" android:exported="true" />
+
         <activity android:name=".RankingActivity" android:exported="true" />
+
         <activity android:name=".AjustesActivity" android:exported="true" />
+
+        <activity android:name=".ForoActivity" android:exported="false" />
+
+        <activity android:name=".FaqActivity" android:exported="false" />
+
+        <activity android:name=".DenunciaActivity" android:exported="false" />
+
+        <activity android:name=".DenunciasActivity" android:exported="false" />
+
+        <activity android:name=".InsigniasActivity" android:exported="false" />
+
+        <activity android:name=".MediaActivity" android:exported="false" />
+
+        <activity android:name=".QuestionActivity" android:exported="false" />
+
         <activity android:name=".LoginActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
     </application>
 
 </manifest>
