@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_oscuro">
+
+    <!-- FONDO DEL PASILLO -->
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/eetac_pasillo"
+        android:scaleType="centerCrop"
+        android:importantForAccessibility="no" />
+
+    <!-- SOMBRAS E ILUMINACIÓN -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/fondo_menu" />
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:padding="18dp">
+
+            <!-- CABECERA -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <Button
+                    android:id="@+id/btnVolver"
+                    style="@style/FlechaAvatar"
+                    android:text="←"
+                    android:contentDescription="Volver" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="EETAC"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-black"
+                    android:letterSpacing="0.15"
+                    android:textColor="@color/texto_blanco"
+                    android:gravity="center" />
+
+                <Space
+                    android:layout_width="48dp"
+                    android:layout_height="48dp" />
+
+            </LinearLayout>
+
+            <!-- SUBTÍTULO -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="THE LAST EXAM"
+                android:textColor="@color/verde_menta"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.22"
+                android:gravity="center"
+                android:layout_marginBottom="16dp" />
+
+            <!-- TÍTULO -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PERSONALIZA TU AVATAR"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:textColor="@color/texto_blanco"
+                android:gravity="center"
+                android:layout_marginBottom="8dp" />
+
+            <!-- PERSONAJE POR CAPAS -->
+
+            <FrameLayout
+                android:id="@+id/contenedorAvatar"
+                android:layout_width="match_parent"
+                android:layout_height="245dp"
+                android:layout_marginBottom="12dp">
+
+                <!-- CAPA 1: Pelo trasero -->
+
+                <ImageView
+                    android:id="@+id/imgPeloTrasero"
+                    style="@style/CapaAvatar" />
+
+                <!-- CAPA 2: Base -->
+
+                <ImageView
+                    android:id="@+id/imgBase"
+                    style="@style/CapaAvatar"
+                    android:src="@drawable/personaje_base" />
+
+                <!-- CAPA 3: Pantalones -->
+
+                <ImageView
+                    android:id="@+id/imgPantalon"
+                    style="@style/CapaAvatar"
+                    android:src="@drawable/pantalon_gris" />
+
+                <!-- CAPA 4: Chaqueta -->
+
+                <ImageView
+                    android:id="@+id/imgChaqueta"
+                    style="@style/CapaAvatar"
+                    android:src="@drawable/chaqueta_amarilla" />
+
+                <!-- CAPA 5: Cara -->
+
+                <ImageView
+                    android:id="@+id/imgCara"
+                    style="@style/CapaAvatar"
+                    android:src="@drawable/cara_canela" />
+
+                <!-- CAPA 6: Pelo delantero -->
+
+                <ImageView
+                    android:id="@+id/imgPeloDelantero"
+                    style="@style/CapaAvatar"
+                    android:src="@drawable/pelo_castano" />
+
+                <!-- CAPA 7: Accesorios -->
+
+                <ImageView
+                    android:id="@+id/imgAccesorio"
+                    style="@style/CapaAvatar" />
+
+            </FrameLayout>
+
+            <!-- PESTAÑAS DE PERSONALIZACIÓN -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <Button
+                    android:id="@+id/btnAspecto"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="5dp"
+                    android:background="@drawable/boton_pestana"
+                    android:text="ASPECTO"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="@color/texto_blanco" />
+
+                <Button
+                    android:id="@+id/btnVestuario"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="5dp"
+                    android:background="@drawable/boton_pestana"
+                    android:text="VESTUARIO"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="@color/texto_blanco" />
+
+            </LinearLayout>
+
+            <!-- PANEL DE ASPECTO -->
+
+            <LinearLayout
+                android:id="@+id/panelAspecto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/fondo_personalizacion"
+                android:padding="14dp"
+                android:visibility="visible">
+
+                <!-- OPCIÓN 1: TONO DE PIEL -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <Button
+                        android:id="@+id/btnPielAnterior"
+                        style="@style/FlechaAvatar"
+                        android:text="❮"
+                        android:contentDescription="Tono de piel anterior" />
+
+                    <LinearLayout
+                        style="@style/ContenedorOpcionAvatar">
+
+                        <TextView
+                            style="@style/CategoriaAvatar"
+                            android:text="TONO DE PIEL" />
+
+                        <TextView
+                            android:id="@+id/txtPiel"
+                            style="@style/ValorAvatar"
+                            android:text="Canela" />
+
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/btnPielSiguiente"
+                        style="@style/FlechaAvatar"
+                        android:text="❯"
+                        android:contentDescription="Tono de piel siguiente" />
+
+                </LinearLayout>
+
+                <!-- SEPARADOR -->
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#4056858C"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp" />
+
+                <!-- OPCIÓN 2: PEINADO -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <Button
+                        android:id="@+id/btnPeinadoAnterior"
+                        style="@style/FlechaAvatar"
+                        android:text="❮"
+                        android:contentDescription="Peinado anterior" />
+
+                    <LinearLayout
+                        style="@style/ContenedorOpcionAvatar">
+
+                        <TextView
+                            style="@style/CategoriaAvatar"
+                            android:text="PEINADO" />
+
+                        <TextView
+                            android:id="@+id/txtPeinado"
+                            style="@style/ValorAvatar"
+                            android:text="Corto" />
+
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/btnPeinadoSiguiente"
+                        style="@style/FlechaAvatar"
+                        android:text="❯"
+                        android:contentDescription="Peinado siguiente" />
+
+                </LinearLayout>
+
+                <!-- SEPARADOR -->
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#4056858C"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp" />
+
+                <!-- OPCIÓN 3: COLOR DE PELO -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <Button
+                        android:id="@+id/btnColorAnterior"
+                        style="@style/FlechaAvatar"
+                        android:text="❮"
+                        android:contentDescription="Color anterior" />
+
+                    <LinearLayout
+                        style="@style/ContenedorOpcionAvatar">
+
+                        <TextView
+                            style="@style/CategoriaAvatar"
+                            android:text="COLOR DE PELO" />
+
+                        <TextView
+                            android:id="@+id/txtColorPelo"
+                            style="@style/ValorAvatar"
+                            android:text="Castaño" />
+
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/btnColorSiguiente"
+                        style="@style/FlechaAvatar"
+                        android:text="❯"
+                        android:contentDescription="Color siguiente" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- PANEL DE VESTUARIO -->
+
+            <LinearLayout
+                android:id="@+id/panelVestuario"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/fondo_personalizacion"
+                android:padding="14dp"
+                android:visibility="gone">
+
+                <!-- OPCIÓN 1: CHAQUETA -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <Button
+                        android:id="@+id/btnChaquetaAnterior"
+                        style="@style/FlechaAvatar"
+                        android:text="❮"
+                        android:contentDescription="Chaqueta anterior" />
+
+                    <LinearLayout
+                        style="@style/ContenedorOpcionAvatar">
+
+                        <TextView
+                            style="@style/CategoriaAvatar"
+                            android:text="CHAQUETA" />
+
+                        <TextView
+                            android:id="@+id/txtChaqueta"
+                            style="@style/ValorAvatar"
+                            android:text="Amarilla" />
+
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/btnChaquetaSiguiente"
+                        style="@style/FlechaAvatar"
+                        android:text="❯"
+                        android:contentDescription="Chaqueta siguiente" />
+
+                </LinearLayout>
+
+                <!-- SEPARADOR -->
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#4056858C"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp" />
+
+                <!-- OPCIÓN 2: PANTALONES -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <Button
+                        android:id="@+id/btnPantalonAnterior"
+                        style="@style/FlechaAvatar"
+                        android:text="❮"
+                        android:contentDescription="Pantalón anterior" />
+
+                    <LinearLayout
+                            style="@style/ContenedorOpcionAvatar">
+
+                        <TextView
+                            style="@style/CategoriaAvatar"
+                            android:text="PANTALONES" />
+
+                        <TextView
+                            android:id="@+id/txtPantalon"
+                            style="@style/ValorAvatar"
+                            android:text="Grises" />
+
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/btnPantalonSiguiente"
+                        style="@style/FlechaAvatar"
+                        android:text="❯"
+                        android:contentDescription="Pantalón siguiente" />
+
+                </LinearLayout>
+
+                <!-- SEPARADOR -->
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#4056858C"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp" />
+
+                <!-- OPCIÓN 3: ACCESORIOS -->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <Button
+                        android:id="@+id/btnAccesorioAnterior"
+                        style="@style/FlechaAvatar"
+                        android:text="❮"
+                        android:contentDescription="Accesorio anterior" />
+
+                    <LinearLayout
+                        style="@style/ContenedorOpcionAvatar">
+
+                        <TextView
+                            style="@style/CategoriaAvatar"
+                            android:text="ACCESORIOS" />
+
+                        <TextView
+                            android:id="@+id/txtAccesorio"
+                            style="@style/ValorAvatar"
+                            android:text="Sin accesorios" />
+
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/btnAccesorioSiguiente"
+                        style="@style/FlechaAvatar"
+                        android:text="❯"
+                        android:contentDescription="Accesorio siguiente" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- BOTÓN GUARDAR AVATAR -->
+
+            <Button
+                android:id="@+id/btnGuardarAvatar"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/boton_jugar"
+                android:text="GUARDAR AVATAR"
+                android:textColor="@color/texto_oscuro"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.06"
+                android:elevation="4dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

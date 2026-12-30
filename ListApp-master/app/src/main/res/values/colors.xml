@@ -3,4 +3,21 @@
     <color name="colorPrimary">#008577</color>
     <color name="colorPrimaryDark">#00574B</color>
     <color name="colorAccent">#D81B60</color>
+    <!-- Colores del nuevo diseño EETAC -->
+    <color name="fondo_oscuro">#071316</color>
+    <color name="fondo_boton">#E6102329</color>
+    <color name="borde_boton">#56858C</color>
+
+    <color name="verde_menta">#78F5D0</color>
+    <color name="verde_seleccionado">#204D42</color>
+
+    <color name="amarillo_jugar">#FFCC43</color>
+    <color name="amarillo_borde">#FFF0A3</color>
+
+    <color name="texto_blanco">#FFFFFF</color>
+    <color name="texto_secundario">#B8D3D3</color>
+    <color name="texto_oscuro">#101A20</color>
+
+    <color name="barra_experiencia">#66EBC2</color>
+    <color name="fondo_experiencia">#162E34</color>
 </resources>

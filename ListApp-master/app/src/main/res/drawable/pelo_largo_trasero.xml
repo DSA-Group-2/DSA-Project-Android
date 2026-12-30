@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="240dp"
+    android:viewportWidth="160"
+    android:viewportHeight="240">
+
+    <!-- CONTORNO DE LA MELENA -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M29,52
+        Q23,10 77,6
+        Q131,4 133,53
+        L138,105
+        L128,120
+        L110,112
+        L95,123
+        L68,115
+        L48,123
+        L22,108
+        L28,79 Z" />
+
+    <!-- COLOR PRINCIPAL -->
+    <path
+        android:fillColor="#57342D"
+        android:pathData="M34,52
+        Q28,16 77,11
+        Q126,10 128,53
+        L133,103
+        L126,113
+        L109,105
+        L94,116
+        L68,109
+        L49,116
+        L28,105
+        L33,79 Z" />
+
+    <!-- SOMBRAS -->
+    <path
+        android:fillColor="#35221F"
+        android:pathData="M37,48
+        L43,108
+        L30,101 Z
+
+        M119,45
+        L131,102
+        L117,110 Z" />
+
+    <!-- REFLEJOS -->
+    <path
+        android:fillColor="#805044"
+        android:pathData="M34,46
+        L39,33 L40,82
+        L35,96 Z
+
+        M122,34
+        L127,54 L129,92
+        L123,78 Z" />
+
+</vector>

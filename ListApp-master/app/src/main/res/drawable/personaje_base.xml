@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="240dp"
+    android:viewportWidth="160"
+    android:viewportHeight="240">
+
+    <!-- SOMBRA DEL PERSONAJE -->
+    <path
+        android:fillColor="#88000000"
+        android:pathData="M14,222
+        Q80,208 146,222
+        Q80,244 14,222 Z" />
+
+    <!-- MOCHILA DE SUPERVIVENCIA -->
+
+    <!-- Contorno -->
+    <path
+        android:fillColor="#0B1118"
+        android:pathData="M26,144
+        L22,94
+        Q22,76 41,74
+        H115
+        Q134,73 135,93
+        L131,144 Z" />
+
+    <!-- Parte superior de la mochila -->
+    <path
+        android:fillColor="#536574"
+        android:pathData="M27,109
+        V87
+        L42,79
+        H118
+        L131,90
+        V111
+        L115,95
+        H42 Z" />
+
+    <!-- BOTAS -->
+
+    <!-- Contorno de la bota izquierda -->
+    <path
+        android:fillColor="#0B1118"
+        android:pathData="M48,193
+        L73,195
+        L72,221
+        L67,225
+        H28
+        L30,212
+        L44,205 Z" />
+
+    <!-- Contorno de la bota derecha -->
+    <path
+        android:fillColor="#0B1118"
+        android:pathData="M89,194
+        H114
+        L119,206
+        L132,211
+        L134,225
+        H87 Z" />
+
+    <!-- Interior de las botas -->
+    <path
+        android:fillColor="#28343E"
+        android:pathData="M33,215
+        L52,204
+        H69 V219
+        H32 Z
+
+        M92,204
+        H109
+        L128,215
+        V219 H92 Z" />
+
+    <!-- Reflejos de las botas -->
+    <path
+        android:fillColor="#536574"
+        android:pathData="M34,215
+        L47,207
+        H59
+        L49,215 Z
+
+        M94,208
+        H108
+        L116,215
+        H95 Z" />
+
+    <!-- Detalles amarillos -->
+    <path
+        android:fillColor="#FFCB54"
+        android:pathData="M48,202
+        H68 V206
+        H48 Z
+
+        M94,202
+        H112 V206
+        H94 Z" />
+
+    <!-- GUANTES -->
+
+    <!-- Guante izquierdo -->
+    <path
+        android:fillColor="#0B1118"
+        android:pathData="M17,139
+        L38,141
+        L36,163
+        L30,170
+        L17,165
+        L13,156 Z" />
+
+    <!-- Guante derecho -->
+    <path
+        android:fillColor="#0B1118"
+        android:pathData="M122,140
+        L143,137
+        L147,156
+        L141,166
+        L129,169
+        L122,160 Z" />
+
+    <!-- Reflejos de los guantes -->
+    <path
+        android:fillColor="#28343E"
+        android:pathData="M18,146
+        H31
+        L27,162
+        L19,158 Z
+
+        M128,146
+        H141
+        L143,155
+        L134,163 Z" />
+
+</vector>

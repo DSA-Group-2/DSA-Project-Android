@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="240dp"
+    android:viewportWidth="160"
+    android:viewportHeight="240">
+
+    <!-- CONTORNO DE LA CABEZA Y OREJAS -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M36,58
+        Q31,14 80,13
+        Q126,12 123,58
+        Q135,60 124,76
+        L115,79
+        Q110,94 87,98
+        Q59,99 46,79
+        Q34,80 31,68
+        Q30,58 36,58 Z" />
+
+    <!-- SOMBRA DE LA PIEL -->
+    <path
+        android:fillColor="#B66449"
+        android:pathData="M44,58
+        Q50,20 85,23
+        Q118,24 118,62
+        Q132,59 121,72
+        L113,74
+        Q110,91 87,94
+        Q63,96 48,75
+        Q37,78 35,65
+        Q37,59 44,64 Z" />
+
+    <!-- COLOR PRINCIPAL DE LA CARA -->
+    <path
+        android:fillColor="#E1A06D"
+        android:pathData="M51,59
+        L61,34
+        H110
+        L116,52
+        L112,75
+        Q106,92 86,92
+        Q68,92 57,77 Z" />
+
+    <!-- ILUMINACIÓN DE LA CARA -->
+    <path
+        android:fillColor="#F6BD88"
+        android:pathData="M68,43
+        L105,36
+        L113,49
+        L111,69
+        L91,79
+        L65,67 Z" />
+
+    <!-- OREJA IZQUIERDA -->
+    <path
+        android:fillColor="#E1A06D"
+        android:pathData="M39,64
+        Q43,62 46,69
+        L44,73
+        Q38,71 39,64 Z" />
+
+    <!-- OREJA DERECHA -->
+    <path
+        android:fillColor="#E1A06D"
+        android:pathData="M117,64
+        Q126,60 124,67
+        Q122,72 117,72 Z" />
+
+    <!-- CEJA IZQUIERDA -->
+    <path
+        android:fillColor="#36231F"
+        android:pathData="M61,55
+        Q68,51 77,56
+        L76,58
+        L61,57 Z" />
+
+    <!-- CEJA DERECHA -->
+    <path
+        android:fillColor="#36231F"
+        android:pathData="M95,56
+        Q101,51 110,54
+        L109,56
+        L95,58 Z" />
+
+    <!-- OJO IZQUIERDO -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M64,65
+        Q64,56 73,60
+        Q78,64 74,70
+        Q66,74 64,65 Z" />
+
+    <!-- OJO DERECHO -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M97,65
+        Q97,57 105,60
+        Q110,65 105,70
+        Q98,73 97,65 Z" />
+
+    <!-- BRILLO DE LOS OJOS -->
+    <path
+        android:fillColor="#FFF9F2"
+        android:pathData="M67,61
+        H71 V65 H67 Z
+
+        M99,61
+        H103 V65 H99 Z" />
+
+    <!-- NARIZ -->
+    <path
+        android:fillColor="#B66449"
+        android:pathData="M86,68
+        L91,74
+        L84,74 Z" />
+
+    <!-- MEJILLA IZQUIERDA -->
+    <path
+        android:fillColor="#D47C60"
+        android:pathData="M57,73
+        Q63,71 69,74
+        L64,77 Z" />
+
+    <!-- MEJILLA DERECHA -->
+    <path
+        android:fillColor="#D47C60"
+        android:pathData="M101,74
+        L111,72
+        L106,77 Z" />
+
+    <!-- SONRISA -->
+    <path
+        android:fillColor="#241A1A"
+        android:pathData="M78,81
+        Q87,84 96,80
+        Q89,90 78,81 Z" />
+
+</vector>

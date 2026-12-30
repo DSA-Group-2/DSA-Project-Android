@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo_oscuro">
+
+    <!-- CAPA 1: Fondo del pasillo EETAC -->
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/eetac_pasillo"
+        android:scaleType="centerCrop"
+        android:importantForAccessibility="no" />
+
+    <!-- CAPA 2: Sombras e iluminación -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/fondo_menu" />
+
+    <!-- CAPA 3: Contenido de la pantalla -->
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingLeft="20dp"
+            android:paddingRight="20dp"
+            android:paddingTop="28dp"
+            android:paddingBottom="28dp">
+
+            <!-- TÍTULO DEL JUEGO -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="EETAC"
+                android:textColor="@color/texto_blanco"
+                android:textSize="46sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:letterSpacing="0.15"
+                android:gravity="center"
+                android:shadowColor="#CC000000"
+                android:shadowDx="0"
+                android:shadowDy="3"
+                android:shadowRadius="8" />
+
+            <!-- SUBTÍTULO -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="THE LAST EXAM"
+                android:textColor="@color/verde_menta"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.25"
+                android:gravity="center"
+                android:layout_marginBottom="30dp" />
+
+            <!-- LÍNEA DECORATIVA -->
+
+            <View
+                android:layout_width="65dp"
+                android:layout_height="3dp"
+                android:background="@color/verde_menta"
+                android:layout_marginBottom="22dp" />
+
+            <!-- TÍTULO DE LA SELECCIÓN -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ELIGE TU AVATAR"
+                android:textColor="@color/texto_blanco"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:letterSpacing="0.05"
+                android:gravity="center"
+                android:layout_marginBottom="8dp" />
+
+            <!-- TEXTO EXPLICATIVO -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="¿Quién sobrevivirá al último examen?"
+                android:textColor="@color/texto_secundario"
+                android:textSize="15sp"
+                android:gravity="center"
+                android:layout_marginBottom="27dp" />
+
+            <!-- CONTENEDOR DE LOS AVATARES -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:baselineAligned="false"
+                android:gravity="center">
+
+                <!-- AVATAR 1: PELO CORTO -->
+
+                <LinearLayout
+                    android:id="@+id/tarjetaHombre"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:background="@drawable/tarjeta_personaje"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:contentDescription="Elegir avatar con pelo corto">
+
+                    <!-- Imagen del avatar -->
+
+                    <ImageView
+                        android:id="@+id/imgHombre"
+                        android:layout_width="match_parent"
+                        android:layout_height="225dp"
+                        android:src="@drawable/personaje_preview"
+                        android:scaleType="fitCenter"
+                        android:importantForAccessibility="no" />
+
+                    <!-- Indicador de selección -->
+
+                    <TextView
+                        android:id="@+id/checkHombre"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="✓"
+                        android:textColor="@color/verde_menta"
+                        android:textSize="26sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:visibility="invisible"
+                        android:importantForAccessibility="no"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+                <!-- AVATAR 2: PELO RIZADO -->
+
+                <LinearLayout
+                    android:id="@+id/tarjetaMujer"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="8dp"
+                    android:background="@drawable/tarjeta_personaje"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:contentDescription="Elegir avatar con pelo rizado">
+
+                    <!-- Imagen del avatar -->
+
+                    <ImageView
+                        android:id="@+id/imgMujer"
+                        android:layout_width="match_parent"
+                        android:layout_height="225dp"
+                        android:src="@drawable/personaje_mujer_preview"
+                        android:scaleType="fitCenter"
+                        android:importantForAccessibility="no" />
+
+                    <!-- Indicador de selección -->
+
+                    <TextView
+                        android:id="@+id/checkMujer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="✓"
+                        android:textColor="@color/verde_menta"
+                        android:textSize="26sp"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:visibility="invisible"
+                        android:importantForAccessibility="no"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- MENSAJE INFORMATIVO -->
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Podrás personalizar tu avatar en el siguiente paso."
+                android:textColor="@color/texto_secundario"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="24dp" />
+
+            <!-- BOTÓN CONTINUAR -->
+
+            <Button
+                android:id="@+id/btnContinuar"
+                android:layout_width="match_parent"
+                android:layout_height="62dp"
+                android:background="@drawable/boton_continuar"
+                android:text="CONTINUAR  ➜"
+                android:textColor="@color/texto_blanco"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"
+                android:enabled="false"
+                android:elevation="4dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

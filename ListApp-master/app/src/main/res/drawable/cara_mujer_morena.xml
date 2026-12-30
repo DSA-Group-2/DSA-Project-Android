@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="240dp"
+    android:viewportWidth="160"
+    android:viewportHeight="240">
+
+    <!-- Contorno de la cabeza -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M36,58 Q31,14 80,13
+        Q126,12 123,58 Q135,60 124,76
+        L115,79 Q108,94 87,98
+        Q62,98 46,79 Q34,80 31,68
+        Q30,58 36,58 Z" />
+
+    <!-- Sombra de la piel -->
+    <path
+        android:fillColor="#7A3F33"
+        android:pathData="M44,58 Q50,20 85,23
+        Q118,24 118,62 Q132,59 121,72
+        L113,74 Q108,91 87,94
+        Q64,95 48,75 Q37,78 35,65
+        Q37,59 44,64 Z" />
+
+    <!-- Color principal -->
+    <path
+        android:fillColor="#AC6542"
+        android:pathData="M51,59 L61,34 H110
+        L116,52 L112,75
+        Q105,92 86,92
+        Q68,92 57,77 Z" />
+
+    <!-- Iluminación -->
+    <path
+        android:fillColor="#CB8156"
+        android:pathData="M68,43 L105,36
+        L113,49 L111,69
+        L91,79 L65,67 Z" />
+
+    <!-- Orejas -->
+    <path
+        android:fillColor="#AC6542"
+        android:pathData="M39,64 Q43,62 46,69
+        L44,73 Q38,71 39,64 Z
+        M117,64 Q126,60 124,67
+        Q122,72 117,72 Z" />
+
+    <!-- Cejas -->
+    <path
+        android:fillColor="#57342D"
+        android:pathData="M60,54 Q68,49 77,54
+        L76,56 Q68,53 60,56 Z
+        M95,54 Q103,49 111,54
+        L110,56 Q103,53 95,56 Z" />
+
+    <!-- Ojos -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M62,64 Q62,57 69,57
+        Q77,57 77,65 Q77,72 70,72
+        Q62,72 62,64 Z
+        M95,64 Q95,57 102,57
+        Q110,57 110,65 Q110,72 103,72
+        Q95,72 95,64 Z" />
+
+    <!-- Pestañas -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M64,62 L57,57 L60,63
+        L65,65 Z
+        M108,62 L115,57 L112,63
+        L107,65 Z" />
+
+    <!-- Iris -->
+    <path
+        android:fillColor="#684335"
+        android:pathData="M65,66 Q70,70 75,65
+        Q74,71 70,71 Q66,71 65,66 Z
+        M98,66 Q103,70 108,65
+        Q107,71 103,71 Q99,71 98,66 Z" />
+
+    <!-- Brillo de los ojos -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,60 H70 V65 H65 Z
+        M98,60 H103 V65 H98 Z
+        M72,66 H74 V68 H72 Z
+        M105,66 H107 V68 H105 Z" />
+
+    <!-- Nariz -->
+    <path
+        android:fillColor="#8C4936"
+        android:pathData="M86,69 L90,74 L84,74 Z" />
+
+    <!-- Mejillas -->
+    <path
+        android:fillColor="#B75E51"
+        android:pathData="M56,74 Q63,71 70,75
+        Q64,81 56,74 Z
+        M101,75 Q108,71 114,74
+        Q108,81 101,75 Z" />
+
+    <!-- Sonrisa -->
+    <path
+        android:fillColor="#713937"
+        android:pathData="M77,81 Q87,84 96,80
+        Q88,91 77,81 Z" />
+
+    <!-- Pendientes -->
+    <path
+        android:fillColor="#FFCF54"
+        android:pathData="M40,74
+        A2.5,2.5 0,1 0,45,74
+        A2.5,2.5 0,1 0,40,74 Z
+        M118,74
+        A2.5,2.5 0,1 0,123,74
+        A2.5,2.5 0,1 0,118,74 Z" />
+
+</vector>

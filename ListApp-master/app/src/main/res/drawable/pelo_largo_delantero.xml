@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="240dp"
+    android:viewportWidth="160"
+    android:viewportHeight="240">
+
+    <!-- CONTORNO DEL PELO -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M43,106
+        L23,92 L30,75
+        Q18,19 63,13
+        Q111,-1 126,36
+        L133,91 L115,104
+        L110,87 L118,65
+        L107,36 L57,47
+        L53,72 L63,94 Z" />
+
+    <!-- COLOR PRINCIPAL -->
+    <path
+        android:fillColor="#57342D"
+        android:pathData="M42,100
+        L29,90 L35,73
+        Q25,23 64,17
+        Q109,4 122,39
+        L128,88 L118,98
+        L115,88 L122,67
+        L111,34 L105,29
+        L53,44 L48,73
+        L57,92 Z" />
+
+    <!-- SOMBRA DEL MECHÓN IZQUIERDO -->
+    <path
+        android:fillColor="#38231F"
+        android:pathData="M35,55
+        L48,45 L43,73
+        L54,91 L42,99
+        L34,88 L39,74 Z" />
+
+    <!-- SOMBRA DEL MECHÓN DERECHO -->
+    <path
+        android:fillColor="#38231F"
+        android:pathData="M114,35
+        L122,39 L128,88
+        L118,98 L119,81
+        L124,65 Z" />
+
+    <!-- REFLEJO SUPERIOR -->
+    <path
+        android:fillColor="#815044"
+        android:pathData="M39,37
+        Q51,15 80,15
+        Q100,12 114,29
+        L96,22 L72,24
+        L51,31 Z" />
+
+    <!-- MECHÓN FRONTAL -->
+    <path
+        android:fillColor="#6B4035"
+        android:pathData="M48,42
+        Q65,22 99,23
+        L105,29 L79,32
+        L59,40 Z" />
+
+    <!-- BRILLO DEL PELO -->
+    <path
+        android:fillColor="#996452"
+        android:pathData="M46,31
+        Q62,16 82,18
+        L65,22 L54,28 Z" />
+
+    <!-- REFLEJOS LATERALES -->
+    <path
+        android:fillColor="#805044"
+        android:pathData="M37,47
+        L42,39 L39,66
+        L36,73 Z
+
+        M118,47
+        L123,60 L124,77
+        L121,71 Z" />
+
+</vector>

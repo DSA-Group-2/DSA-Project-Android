@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="240dp"
+    android:viewportWidth="160"
+    android:viewportHeight="240">
+
+    <!-- Correas laterales -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M42,65
+        L65,75 L63,81
+        L42,71 Z
+
+        M110,75
+        L122,65 L123,72
+        L111,82 Z" />
+
+    <!-- Contorno exterior -->
+    <path
+        android:fillColor="#080F16"
+        android:pathData="M53,76
+        L70,73 L85,67
+        L102,73 L117,77
+        L111,92 L94,102
+        H77 L59,93 Z" />
+
+    <!-- Cuerpo de la máscara -->
+    <path
+        android:fillColor="#354650"
+        android:pathData="M59,79
+        L73,76 L85,71
+        L100,76 L112,80
+        L107,89 L93,98
+        H78 L64,89 Z" />
+
+    <!-- Protección central -->
+    <path
+        android:fillColor="#19262D"
+        android:pathData="M74,79
+        L85,73 L97,79
+        L96,93 L86,99
+        L75,93 Z" />
+
+    <!-- Filtro izquierdo -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M55,80
+        L65,76 L74,82
+        L72,94 L61,96
+        L54,89 Z" />
+
+    <!-- Filtro derecho -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M98,82
+        L107,76 L117,80
+        L118,89 L111,96
+        L100,94 Z" />
+
+    <!-- Interior de los filtros -->
+    <path
+        android:fillColor="#607681"
+        android:pathData="M59,82
+        L65,80 L70,84
+        L68,91 L62,92
+        L58,88 Z
+
+        M102,84
+        L107,80 L113,82
+        L114,88 L110,92
+        L104,91 Z" />
+
+    <!-- Detalles luminosos -->
+    <path
+        android:fillColor="@color/verde_menta"
+        android:pathData="M61,84 H67 V88 H61 Z
+        M105,84 H111 V88 H105 Z" />
+
+    <!-- Rejillas centrales -->
+    <path
+        android:fillColor="#81959D"
+        android:pathData="M79,81 H93 V83 H79 Z
+        M79,86 H93 V88 H79 Z
+        M81,91 H91 V93 H81 Z" />
+
+</vector>

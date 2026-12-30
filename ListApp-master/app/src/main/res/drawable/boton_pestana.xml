@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Pestaña seleccionada -->
+    <item android:state_selected="true">
+
+        <shape android:shape="rectangle">
+
+            <!-- Degradado verde -->
+            <gradient
+                android:startColor="#305F50"
+                android:endColor="@color/verde_seleccionado"
+                android:angle="270" />
+
+            <!-- Esquinas redondeadas -->
+            <corners android:radius="14dp" />
+
+            <!-- Borde verde menta -->
+            <stroke
+                android:width="2dp"
+                android:color="@color/verde_menta" />
+
+            <padding
+                android:left="6dp"
+                android:right="6dp"
+                android:top="10dp"
+                android:bottom="10dp" />
+
+        </shape>
+
+    </item>
+
+    <!-- Pestaña mientras se pulsa -->
+    <item android:state_pressed="true">
+
+        <shape android:shape="rectangle">
+
+            <solid android:color="#405F58" />
+
+            <corners android:radius="14dp" />
+
+            <stroke
+                android:width="1.5dp"
+                android:color="@color/verde_menta" />
+
+        </shape>
+
+    </item>
+
+    <!-- Pestaña sin seleccionar -->
+    <item>
+
+        <shape android:shape="rectangle">
+
+            <solid android:color="@color/fondo_boton" />
+
+            <corners android:radius="14dp" />
+
+            <stroke
+                android:width="1.5dp"
+                android:color="@color/borde_boton" />
+
+            <padding
+                android:left="6dp"
+                android:right="6dp"
+                android:top="10dp"
+                android:bottom="10dp" />
+
+        </shape>
+
+    </item>
+
+</selector>
