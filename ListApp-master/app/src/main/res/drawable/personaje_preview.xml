@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- CAPA 1: Base del personaje -->
+    <item
+        android:drawable="@drawable/personaje_base" />
+
+    <!-- CAPA 2: Pantalones grises -->
+    <item
+        android:drawable="@drawable/pantalon_gris" />
+
+    <!-- CAPA 3: Chaqueta amarilla -->
+    <item
+        android:drawable="@drawable/chaqueta_amarilla" />
+
+    <!-- CAPA 4: Cara del personaje -->
+    <item
+        android:drawable="@drawable/cara_canela" />
+
+    <!-- CAPA 5: Pelo castaño -->
+    <item
+        android:drawable="@drawable/pelo_castano" />
+
+</layer-list>

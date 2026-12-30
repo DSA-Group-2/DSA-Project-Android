@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="240dp"
+    android:viewportWidth="160"
+    android:viewportHeight="240">
+
+    <!-- CONTORNO EXTERIOR DE LA MELENA -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M30,44
+        Q14,32 34,22
+        Q29,8 50,12
+        Q58,0 75,7
+        Q92,-1 104,10
+        Q126,5 126,24
+        Q145,27 136,44
+        Q151,55 139,70
+        Q151,82 139,94
+        Q148,112 130,116
+        Q126,130 108,119
+        Q94,132 80,120
+        Q63,132 52,118
+        Q32,128 28,112
+        Q10,108 19,92
+        Q5,80 19,68
+        Q7,53 30,44 Z" />
+
+    <!-- COLOR PRINCIPAL CASTAÑO -->
+    <path
+        android:fillColor="#57342D"
+        android:pathData="M35,44
+        Q21,33 40,26
+        Q34,14 53,18
+        Q62,6 76,13
+        Q92,5 103,16
+        Q121,11 120,29
+        Q139,31 130,45
+        Q144,56 132,69
+        Q145,82 132,93
+        Q141,107 125,110
+        Q121,123 107,112
+        Q94,124 80,113
+        Q65,125 54,111
+        Q38,120 34,106
+        Q17,103 26,91
+        Q12,80 26,67
+        Q14,54 35,44 Z" />
+
+    <!-- SOMBRAS INTERIORES -->
+    <path
+        android:fillColor="#35221F"
+        android:pathData="M42,37
+        Q25,49 36,65
+        Q21,79 38,89
+        Q26,103 50,111
+        L65,88 Z
+
+        M115,30
+        Q135,43 123,61
+        Q140,74 126,86
+        Q139,100 116,111
+        L100,85 Z" />
+
+    <!-- REFLEJOS LATERALES -->
+    <path
+        android:fillColor="#815044"
+        android:pathData="M25,52
+        Q20,63 33,67
+        Q24,59 31,53 Z
+
+        M23,80
+        Q19,92 33,94
+        Q26,86 30,79 Z
+
+        M130,45
+        Q142,55 131,63
+        Q135,54 126,49 Z
+
+        M132,78
+        Q142,89 128,96
+        Q134,87 125,84 Z" />
+
+</vector>

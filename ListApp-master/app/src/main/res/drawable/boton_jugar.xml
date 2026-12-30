@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#66FFFFFF">
+
+    <item>
+        <shape android:shape="rectangle">
+
+            <!-- Degradado amarillo -->
+            <gradient
+                android:startColor="#FFE477"
+                android:endColor="@color/amarillo_jugar"
+                android:angle="270" />
+
+            <!-- Bordes redondeados -->
+            <corners android:radius="18dp" />
+
+            <!-- Contorno amarillo claro -->
+            <stroke
+                android:width="2dp"
+                android:color="@color/amarillo_borde" />
+
+            <!-- Espacio interior -->
+            <padding
+                android:left="16dp"
+                android:right="16dp"
+                android:top="12dp"
+                android:bottom="12dp" />
+
+        </shape>
+    </item>
+
+</ripple>

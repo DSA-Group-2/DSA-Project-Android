@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="240dp"
+    android:viewportWidth="160"
+    android:viewportHeight="240">
+
+    <!-- Contorno de la gorra -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M25,52
+        L29,27
+        Q32,8 61,5
+        Q99,-2 120,13
+        Q132,22 133,44
+        L119,50
+        L65,48 Z" />
+
+    <!-- Tela verde oscura -->
+    <path
+        android:fillColor="#28574F"
+        android:pathData="M31,46
+        L34,27
+        Q38,12 63,10
+        Q98,3 116,17
+        Q126,23 128,41
+        L115,45
+        L65,43 Z" />
+
+    <!-- Sombras laterales -->
+    <path
+        android:fillColor="#173B38"
+        android:pathData="M31,46
+        L34,27
+        Q39,14 61,11
+        L51,43 Z
+
+        M111,15
+        Q126,24 128,41
+        L112,43 Z" />
+
+    <!-- Reflejos de la tela -->
+    <path
+        android:fillColor="#47877A"
+        android:pathData="M39,26
+        Q48,12 78,10
+        L58,17 Z" />
+
+    <!-- Botón superior -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M75,3
+        Q80,0 85,3
+        V7 H75 Z" />
+
+    <!-- Visera exterior -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M38,44
+        Q91,35 129,39
+        L151,48
+        Q155,55 141,57
+        L93,49
+        L52,54 Z" />
+
+    <!-- Visera interior -->
+    <path
+        android:fillColor="#397568"
+        android:pathData="M49,46
+        Q93,39 128,43
+        L146,50
+        L140,52
+        L93,45
+        L55,50 Z" />
+
+    <!-- Borde iluminado -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/verde_menta"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,49 L93,44 L141,51" />
+
+    <!-- LETRA E -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,22
+        H65 V25 H59 V28
+        H64 V31 H59 V34
+        H65 V37 H56 Z" />
+
+    <!-- LETRA E -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67,22
+        H76 V25 H70 V28
+        H75 V31 H70 V34
+        H76 V37 H67 Z" />
+
+    <!-- LETRA T -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,22
+        H88 V25 H84.5
+        V37 H81.5 V25
+        H78 Z" />
+
+    <!-- LETRA A -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M90,37
+        L95,23 L100,37
+        M92,32 H98" />
+
+    <!-- LETRA C -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M111,22
+        H102 V37 H111
+        V34 H105 V25
+        H111 Z" />
+
+</vector>

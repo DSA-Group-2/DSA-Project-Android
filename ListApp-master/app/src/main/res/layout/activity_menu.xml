@@ -1,149 +1,365 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/eetac_pasillo"
-    android:fillViewport="true">
+    android:background="@color/fondo_oscuro"
+    tools:context=".MenuActivity">
 
-    <LinearLayout
+    <ImageView
+        android:id="@+id/imgFondoMenu"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:orientation="vertical"
-        android:gravity="center"
-        android:padding="28dp"
-        android:background="#99000000">
+        android:src="@drawable/eetac_pasillo"
+        android:scaleType="centerCrop"
+        android:importantForAccessibility="no" />
 
+    <View
+        android:id="@+id/sombraMenu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/fondo_menu" />
 
-        <TextView
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none"
+        android:overScrollMode="never">
+
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="EETAC"
-            android:textColor="#E1E6DA"
-            android:textStyle="bold"
-            android:textSize="45sp"
-            android:gravity="center" />
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            android:paddingTop="14dp"
+            android:paddingBottom="18dp">
 
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="THE LAST EXAM"
-            android:textColor="#A0B4A0"
-            android:textSize="20sp"
-            android:letterSpacing="0.15"
-            android:gravity="center"
-            android:layout_marginBottom="45dp" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingLeft="4dp"
+                android:paddingRight="4dp">
 
-        <Button
-            android:id="@+id/btnJugar"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:layout_marginBottom="14dp"
-            android:background="@drawable/boton_menu"
-            android:text="JUGAR"
-            android:textColor="#FFFFFF" />
+                <Button
+                    android:id="@+id/btnAjustes"
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:minWidth="0dp"
+                    android:minHeight="0dp"
+                    android:background="@drawable/fondo_ajustes"
+                    android:drawableTop="@drawable/ic_ajustes"
+                    android:drawablePadding="0dp"
+                    android:padding="11dp"
+                    android:gravity="center"
+                    android:textSize="0sp"
+                    android:contentDescription="Ajustes" />
 
-        <Button
-            android:id="@+id/btnTienda"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="TIENDA"
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu"
-            android:layout_marginBottom="14dp" />
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
 
-        <Button
-            android:id="@+id/btnInventario"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="INVENTARIO"
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu"
-            android:layout_marginBottom="14dp" />
+                <LinearLayout
+                    android:id="@+id/contenedorMonedas"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/fondo_monedas">
 
-        <Button
-            android:id="@+id/btnPerfil"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="PERFIL"
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu"
-            android:layout_marginBottom="14dp" />
+                    <ImageView
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:src="@drawable/ic_moneda"
+                        android:contentDescription="Monedas" />
 
-        <Button
-            android:id="@+id/btnRanking"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="RANKING"
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu"
-            android:layout_marginBottom="14dp" />
+                    <TextView
+                        android:id="@+id/txtMonedasMenu"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:text="—"
+                        tools:text="1.250"
+                        android:textColor="@color/texto_blanco"
+                        android:textSize="19sp"
+                        android:textStyle="bold"
+                        android:gravity="center" />
 
-        <Button
-            android:id="@+id/btnFaq"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="FAQs"
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu"
-            android:layout_marginBottom="14dp" />
+                </LinearLayout>
 
-        <Button
-            android:id="@+id/btnVideos"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="VÍDEOS"
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu"
-            android:layout_marginBottom="14dp" />
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu"
-            android:layout_marginBottom="14dp" />
+            </LinearLayout>
 
-        <Button
-            android:id="@+id/btnAjustes"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="AJUSTES"
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu"
-            android:layout_marginBottom="14dp" />
+            <TextView
+                android:id="@+id/tituloJuego"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="EETAC"
+                android:textSize="46sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:textColor="@color/texto_blanco"
+                android:letterSpacing="0.15"
+                android:gravity="center"
+                android:shadowColor="#DD000000"
+                android:shadowDx="0"
+                android:shadowDy="3"
+                android:shadowRadius="8"
+                android:layout_marginTop="2dp" />
 
-        <Button
-            android:id="@+id/btnPreguntas"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="CONSULTAS / PREGUNTAS"
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu" />
+            <TextView
+                android:id="@+id/subtituloJuego"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="THE LAST EXAM"
+                android:textColor="@color/verde_menta"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.25"
+                android:gravity="center"
+                android:shadowColor="#AA000000"
+                android:shadowRadius="5"
+                android:layout_marginBottom="6dp" />
 
-        <Button
-            android:id="@+id/btnForo"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="FORO"
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu"
-            android:layout_marginTop="14dp"
-            android:layout_marginBottom="14dp" />
+            <FrameLayout
+                android:id="@+id/contenedorAvatarMenu"
+                android:layout_width="match_parent"
+                android:layout_height="245dp"
+                android:layout_marginTop="4dp">
 
-        <Button
-            android:id="@+id/btnDenunciar"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="NOTIFICAR DENUNCIA"
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu"
-            android:layout_marginBottom="14dp" />
+                <ImageView
+                    android:id="@+id/imgPeloTrasero"
+                    style="@style/CapaAvatar" />
 
-        <Button
-            android:id="@+id/btnDenuncias"
-            android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:text="VER DENUNCIAS"
-            android:textColor="#FFFFFF"
-            android:background="@drawable/boton_menu"
-            android:layout_marginBottom="14dp" />
+                <ImageView
+                    android:id="@+id/imgBase"
+                    style="@style/CapaAvatar"
+                    android:src="@drawable/personaje_base" />
 
-    </LinearLayout>
-</ScrollView>
+                <ImageView
+                    android:id="@+id/imgPantalon"
+                    style="@style/CapaAvatar"
+                    android:src="@drawable/pantalon_gris" />
 
+                <ImageView
+                    android:id="@+id/imgChaqueta"
+                    style="@style/CapaAvatar"
+                    android:src="@drawable/chaqueta_amarilla" />
+
+                <ImageView
+                    android:id="@+id/imgCara"
+                    style="@style/CapaAvatar"
+                    android:src="@drawable/cara_canela" />
+
+                <ImageView
+                    android:id="@+id/imgPeloDelantero"
+                    style="@style/CapaAvatar"
+                    android:src="@drawable/pelo_castano" />
+
+                <ImageView
+                    android:id="@+id/imgAccesorio"
+                    style="@style/CapaAvatar" />
+
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/txtUsuarioMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="Leire"
+                android:textColor="@color/texto_blanco"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:shadowColor="#CC000000"
+                android:shadowDx="0"
+                android:shadowDy="2"
+                android:shadowRadius="6"
+                android:layout_marginBottom="14dp" />
+
+            <Button
+                android:id="@+id/btnJugar"
+                android:layout_width="match_parent"
+                android:layout_height="62dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginRight="4dp"
+                android:background="@drawable/boton_jugar"
+                android:text="▶  JUGAR"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif-black"
+                android:letterSpacing="0.06"
+                android:textColor="@color/texto_oscuro"
+                android:gravity="center"
+                android:elevation="5dp" />
+
+            <Button
+                android:id="@+id/btnPersonalizarAvatar"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginRight="4dp"
+                android:background="@drawable/boton_secundario"
+                android:drawableStart="@drawable/ic_personalizar"
+                android:drawablePadding="8dp"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:text="Personalizar avatar"
+                android:textAllCaps="false"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="@color/texto_blanco"
+                android:gravity="center" />
+
+            <LinearLayout
+                style="@style/FilaMenu"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="6dp">
+
+                <Button
+                    android:id="@+id/btnJugador"
+                    style="@style/PestanaMenu"
+                    android:text="Jugador" />
+
+                <Button
+                    android:id="@+id/btnComunidad"
+                    style="@style/PestanaMenu"
+                    android:text="Comunidad" />
+
+                <Button
+                    android:id="@+id/btnAyuda"
+                    style="@style/PestanaMenu"
+                    android:text="Ayuda" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/panelJugador"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <LinearLayout
+                    style="@style/FilaMenu">
+
+                    <Button
+                        android:id="@+id/btnTienda"
+                        style="@style/OpcionMenu"
+                        android:drawableStart="@drawable/ic_tienda"
+                        android:text="Tienda" />
+
+                    <Button
+                        android:id="@+id/btnInventario"
+                        style="@style/OpcionMenu"
+                        android:drawableStart="@drawable/ic_inventario"
+                        android:text="Inventario" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/FilaMenu">
+
+                    <Button
+                        android:id="@+id/btnPerfil"
+                        style="@style/OpcionMenu"
+                        android:drawableStart="@drawable/ic_perfil"
+                        android:text="Perfil" />
+
+                    <Button
+                        android:id="@+id/btnInsignias"
+                        style="@style/OpcionMenu"
+                        android:drawableStart="@drawable/ic_insignias"
+                        android:text="Insignias" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/panelComunidad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    style="@style/FilaMenu">
+
+                    <Button
+                        android:id="@+id/btnForo"
+                        style="@style/OpcionMenu"
+                        android:text="Foro" />
+
+                    <Button
+                        android:id="@+id/btnRanking"
+                        style="@style/OpcionMenu"
+                        android:text="Ranking" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/FilaMenu">
+
+                    <Button
+                        android:id="@+id/btnVideos"
+                        style="@style/OpcionMenu"
+                        android:text="Vídeos" />
+
+                    <Button
+                        android:id="@+id/btnPreguntas"
+                        style="@style/OpcionMenu"
+                        android:text="Consultas" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/panelAyuda"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    style="@style/FilaMenu">
+
+                    <Button
+                        android:id="@+id/btnFaq"
+                        style="@style/OpcionMenu"
+                        android:text="Preguntas frecuentes" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/FilaMenu">
+
+                    <Button
+                        android:id="@+id/btnDenunciar"
+                        style="@style/OpcionMenu"
+                        android:text="Denunciar" />
+
+                    <Button
+                        android:id="@+id/btnDenuncias"
+                        style="@style/OpcionMenu"
+                        android:text="Ver denuncias" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

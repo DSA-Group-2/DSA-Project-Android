@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="240dp"
+    android:viewportWidth="160"
+    android:viewportHeight="240">
+
+    <!-- Diadema exterior -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#080F16"
+        android:strokeWidth="10"
+        android:strokeLineCap="round"
+        android:pathData="M32,61
+        C24,-10 136,-10 128,61" />
+
+    <!-- Diadema interior -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#34434E"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M32,61
+        C24,-10 136,-10 128,61" />
+
+    <!-- Iluminación superior -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/verde_menta"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M43,25
+        Q80,-6 117,25" />
+
+    <!-- Auricular izquierdo -->
+    <path
+        android:fillColor="#080F16"
+        android:pathData="M26,48
+        Q20,48 20,55
+        V76 Q20,83 27,83
+        H40 Q47,83 47,76
+        V55 Q47,48 40,48 Z" />
+
+    <!-- Auricular derecho -->
+    <path
+        android:fillColor="#080F16"
+        android:pathData="M120,48
+        Q113,48 113,55
+        V76 Q113,83 120,83
+        H133 Q140,83 140,76
+        V55 Q140,48 133,48 Z" />
+
+    <!-- Almohadillas -->
+    <path
+        android:fillColor="#34434E"
+        android:pathData="M27,53
+        H39 Q42,53 42,58
+        V73 Q42,78 39,78
+        H27 Q25,78 25,73
+        V58 Q25,53 27,53 Z
+
+        M121,53
+        H133 Q135,53 135,58
+        V73 Q135,78 133,78
+        H121 Q118,78 118,73
+        V58 Q118,53 121,53 Z" />
+
+    <!-- Detalles luminosos -->
+    <path
+        android:fillColor="@color/verde_menta"
+        android:pathData="M28,57 H32 V74 H28 Z
+        M128,57 H132 V74 H128 Z" />
+
+    <!-- Reflejos -->
+    <path
+        android:fillColor="#71818B"
+        android:pathData="M35,55 H39 V61 H35 Z
+        M121,55 H125 V61 H121 Z" />
+
+    <!-- Micrófono -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#10151F"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M35,78 Q38,94 65,89" />
+
+    <!-- Extremo del micrófono -->
+    <path
+        android:fillColor="#10151F"
+        android:pathData="M60,85
+        H72 V92 H60 Z" />
+
+    <path
+        android:fillColor="@color/verde_menta"
+        android:pathData="M63,87 H69 V89 H63 Z" />
+
+</vector>

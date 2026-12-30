@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- CAPA 1: Melena rizada trasera -->
+    <item
+        android:drawable="@drawable/pelo_rizado_trasero" />
+
+    <!-- CAPA 2: Base del personaje -->
+    <item
+        android:drawable="@drawable/personaje_base" />
+
+    <!-- CAPA 3: Pantalones grises -->
+    <item
+        android:drawable="@drawable/pantalon_gris" />
+
+    <!-- CAPA 4: Chaqueta amarilla -->
+    <item
+        android:drawable="@drawable/chaqueta_amarilla" />
+
+    <!-- CAPA 5: Cara femenina -->
+    <item
+        android:drawable="@drawable/cara_mujer_canela" />
+
+    <!-- CAPA 6: Pelo rizado delantero -->
+    <item
+        android:drawable="@drawable/pelo_rizado_delantero" />
+
+</layer-list>
