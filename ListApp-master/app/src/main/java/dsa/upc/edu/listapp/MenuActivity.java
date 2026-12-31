@@ -535,8 +535,8 @@ public class MenuActivity extends AppCompatActivity {
 
         intent.setComponent(
                 new ComponentName(
-                        "dsa.app3",
-                        "com.company.product.OverrideExample"
+                        "dsa2.app",
+                        "com.unity3d.player.UnityPlayerGameActivity"
                 )
         );
 
